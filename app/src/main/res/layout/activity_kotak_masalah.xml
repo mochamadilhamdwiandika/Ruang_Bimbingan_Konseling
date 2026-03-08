@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Kotak Masalah Anonim"
+        android:textSize="20sp"
+        android:textColor="#D32F2F"
+        android:textStyle="bold"
+        android:layout_marginBottom="10dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Identitas Anda akan disembunyikan jika memilih opsi anonim."
+        android:layout_marginBottom="20dp"/>
+
+    <EditText
+        android:id="@+id/etLaporan"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:hint="Tuliskan laporan atau curhatanmu di sini..."
+        android:gravity="top"
+        android:padding="10dp"
+        android:background="@android:drawable/editbox_background_normal"/>
+
+    <CheckBox
+        android:id="@+id/cbAnonim"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Kirim sebagai Anonim"
+        android:layout_marginTop="10dp"/>
+
+    <Button
+        android:id="@+id/btnKirimLaporan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Kirim Laporan"
+        android:layout_marginTop="20dp"/>
+</LinearLayout>
